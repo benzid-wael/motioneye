@@ -17,3 +17,5 @@ dist
 dropbox.keys
 .venv
 _traduko.jar
+config.bat
+node_modules
